@@ -1,0 +1,40 @@
+{
+    "name": "serkannyildirim/lidio-php-sdk",
+    "description": "Unofficial PHP SDK for the Lidio payment API (hosted payment page, payment status, notifications).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["lidio", "payment", "payment-gateway", "hosted-payment", "3d-secure", "sdk", "turkey"],
+    "homepage": "https://github.com/serkannyildirim/lidio-php-sdk",
+    "authors": [
+        {
+            "name": "Serkan Yıldırım",
+            "homepage": "https://github.com/serkannyildirim"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Lidio\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Lidio\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --testsuite unit",
+        "test:integration": "phpunit --testsuite integration"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
